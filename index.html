@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADS Web Studio</title>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    
+    body {
+      background: #0b1220;
+      color: white;
+    }
+    
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+px      position: sticky;
+      top: 0;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .logo img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+    }
+    
+    .logo h2 {
+      color: #4da3ff;
+    }
+    
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      transition: .3s;
+    }
+    
+    nav a:hover {
+      color: #4da3ff;
+    }
+    
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  
+  background:
+    linear-gradient(rgba(11, 18, 32, .88),
+      rgba(11, 18, 32, .88)),
+    url("ads-logo.png");
+  
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+    
+    .hero img {
+      width: 170px;
+      margin-bottom: 20px;
+    }
+    
+    .hero h1 {
+      font-size: 45px;
+      margin-bottom: 15px;
+    }
+    
+    .hero span {
+      color: #4da3ff;
+    }
+    
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+    
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #4da3ff;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      transition: .3s;
+    }
+    
+    .btn:hover {
+  transform: scale(1.08);
+  background: #66b3ff;
+}
+    section {
+      padding: 70px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #4da3ff;
+    }
+    
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    
+    .card {
+      background: #111827;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      transition: .3s;
+    }
+    
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .portfolio {
+      text-align: center;
+    }
+    
+    .contact {
+      text-align: center;
+    }
+    
+    .contact a {
+      color: #4da3ff;
+      text-decoration: none;
+    }
+    
+    footer {
+      background: #111827;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+      color: #aaa;
+    }
+  </style>
+  
+</head>
+
+<body>
+  
+  <header>
+    
+    <div class="logo">
+      <img src="ads-logo.png">
+      <h2>ADS Web Studio</h2>
+    </div>
+    
+    <nav>
+      <a href="#about">About</a>
+      <a href="service.html">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    
+  </header>
+  
+  <section class="hero">
+    
+
+    <h1>Welcome to <span>ADS Web Studio</span></h1>
+    
+    <p>
+  
+  Hi, I'm Amen, founder of ADS Web Studio.
+  
+  I create modern, responsive and professional websites for businesses, hotels, creators and brands around the world.
+  
+</p>
+    
+    <a class="btn" href="service.html">
+  Explore Our Services
+</a>
+<br><br>
+
+<p style="font-size:16px;color:#b0c4de;">
+  Business • Portfolio • Hotel • Restaurant
+</p>
+    
+  </section>
+  
+  <section id="about">
+    
+    <h2>About</h2>
+    
+    <p style="text-align:center; line-height:1.8;">
+      ADS Web Studio was founded by Amen with the goal of creating modern, fast and user-friendly websites.
+      Whether you need a personal portfolio or a business website, ADS aims to provide professional digital solutions.
+    </p>
+    
+  </section>
+  
+  <section id="services">
+    
+    <h2>Website Solutions</h2>
+    
+    <div class="services">
+      
+      <div class="card">
+        <h3>Business Websites</h3>
+        <p>Professional websites for companies and local businesses.</p>
+      </div>
+      
+      <div class="card">
+  <h3>🏢 Business</h3>
+  <p>
+    Construction companies,
+    cafés and local businesses.
+  </p>
+</div>
+      
+      <div class="card">
+  <h3>👤 Portfolio</h3>
+  <p>
+    Professional personal
+    portfolio websites.
+  </p>
+</div>
+      <div class="card">
+  <h3>🏨 Hotel</h3>
+  <p>
+    Luxury hotel and
+    hospitality websites.
+  </p>
+</div>
+    <div class="card">
+  <h3>🍽 Restaurant</h3>
+  <p>
+    Modern restaurant
+    and café websites.
+  </p>
+</div>
+  </section>
+  
+  <section id="portfolio">
+    
+    <h2>Portfolio</h2>
+    
+    <div class="portfolio">
+      
+  🚀 Building New Projects
+  
+     <p>ADS Web Studio is continuously
+building new website concepts.
+
+Visit our Services page
+to explore our latest ideas.</p> 
+    </div>
+    
+  </section>
+  
+  <section id="contact">
+    
+    <h2>Contact</h2>
+    
+    <div class="contact">
+      
+      <p>Email:</p>
+      
+      <p>
+        <a href="mailto:amenhailye23@gmail.com">amenhailye23@gmail.com</a>
+
+      </p>
+      
+      <br>
+      
+      <p>Instagram:</p>
+      
+      <p>
+        <a href="https://instagram.com/ads.webstudio">
+          @ads.webstudio
+        </a>
+      </p>
+      
+    </div>
+    
+  </section>
+  
+  <footer>
+    
+    <p>© 2026 ADS Web Studio</p>
+    
+    <p>Designed and Built by Amen.
+
+ADS Web Studio.</p>
+    
+  </footer>
+  
+</body>
+
+</html>
+
+
+
+
+
+
+
